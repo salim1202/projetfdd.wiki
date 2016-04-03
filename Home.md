@@ -5,5 +5,5 @@ L’application renverra en sortie la liste des règles d’associations génér
 l’utilisateur à la possibilité de fixer un seuil de support compris entre 0,0 et 1,0 et de charger son fichier de données au format .txt ayant la structure suivante :
 00|a|b|c| où 00 est un identifiant et a, b, c sont des items a, b, c, des chaînes de caractères; tous les éléments étant séparés par des ’|’. Les items son classés par ordre alphabétique lors du pré-traitement.
 L’application renverra en sortie la liste des règles d’associations générées :
-1. Sur l’interface ET 
-2. dans un fichier de sortie txt, avec pour chacune des règles d’association son support, sa confiance et son lift
+* Sur l’interface ET 
+* Dans un fichier de sortie txt, avec pour chacune des règles d’association son support, sa confiance et son lift
